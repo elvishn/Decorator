@@ -1,4 +1,6 @@
-package PACKAGE_NAME;
-
-public class Dragon {
+public class Dragon implements Animal{
+    @Override
+    public void walk() {
+        System.out.println("Dragaris! Step-step");
+    }
 }

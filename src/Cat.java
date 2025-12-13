@@ -1,4 +1,6 @@
-package PACKAGE_NAME;
-
-public class Cat {
+public class Cat implements Animal{
+    @Override
+    public void walk() {
+        System.out.println("Meow! Step-step");
+    }
 }
